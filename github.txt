@@ -1,0 +1,56 @@
+1) GIT :-  Git ek technology he jo collaborative coding k liye use hota he (collaborative coding matlab 2 ya 2 se jada log jab ek project pe kam kerte he )
+
+2) GitHub:- gihub ke application he jo git k basis pe bana he 
+
+3) images ko jpeg se webp me convert karege (webp ye light weight hote he)
+
+4) fonts ko ttf se wof2 me convert karege (wof2 ye light weight hote he )
+
+5) HTML ki file ka nam hamesha index.html likh ne ka main file ka 
+
+6) pehele crome pe git download likhna he or git ko download kerna he 
+
+7) install k badh vs code me jo project open he ya jisko github pe upload kerna he usme terminal me 'git init' kerke check kersakte he 
+   git install hua he ki nahi agar hua he to ye line ayegi 'Initialized empty Git repository' nhi ati he to ek baar vs code band kerke chalu
+   kerne ka
+
+8) ab git initialized hogaya he to files pe U , U ayega matlab he untracked 
+
+9) github pe login k badh ek new repository create kerneka jisme hame apna project rakhna he eder mene microsoftpage kerke ek repository
+   banae he esme microsoftpage vala project rakhege fir create pe click kerne k badh niche commands ayege vo sab command terminal me run kerne
+   he
+
+10) fir git init likha fir 'git add .' (matlab jitni bhi files he unko add kerna he github pe upload kerne k liye  ) ab jab git init likha tha
+    tab sab files k aage U likha ara tha Ab A likha ayega matlab ye Add ho hagae he 
+
+11) ab ' git commit -m "first commit" ' matlab jitni bhi changes kiye unko save kerdo fir eske badh email or name puche ga 
+
+12) git config --global user.email 'apni github ki userid likhni he' 
+   git config --global user.name 'github ka username likhna he'
+
+
+
+
+github commands to upload project
+
+
+1) git init
+matlab git ko initialized kiya he or fir sab files k aage U likha ayega matlab he Untracked 
+
+2) git add .  
+matlab jitni bhi files he unko add kerna he github pe upload kerne k liye or fir sab files k aage A likha ayega matlab he Added    
+
+3) git commit -m "first commit" 
+matlab ab jo bhi kiya usko save kerdo fir eske badh email or username k liye niche commands he 
+
+4) git config --global user.email 'apni github ki userid likhni he'
+   git config --global user.name 'github ka username likhna he'
+
+5) git branch -M main  
+matlab ek main nam  ki branch banado or uske under jake beth jao
+
+6)  git remote add origin https://github.com/bharatbhati1234/microsoftpage.git 
+ maltab jo repository me project rakhna he usme ye command uder he reheta he ab New repository create kerte he tab 
+
+7) git push -u origin main 
+matlab push kiya he matlab github pe upload hogaya 
