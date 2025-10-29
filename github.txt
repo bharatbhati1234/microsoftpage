@@ -4,7 +4,7 @@
 
 3) images ko jpeg se webp me convert karege (webp ye light weight hote he)
 
-4) fonts ko ttf se wof2 me convert karege (wof2 ye light weight hote he )
+4) fonts ko ttf se wof2 me convert karege (woff2 ye light weight hote he )
 
 5) HTML ki file ka nam hamesha index.html likh ne ka main file ka 
 
@@ -31,7 +31,7 @@
 
 
 
-github commands to upload project
+Github Commands to upload project ----------------------------------------------------------------------------------------
 
 
 1) git init
@@ -53,4 +53,29 @@ matlab ek main nam  ki branch banado or uske under jake beth jao
  maltab jo repository me project rakhna he usme ye command uder he reheta he ab New repository create kerte he tab 
 
 7) git push -u origin main 
-matlab push kiya he matlab github pe upload hogaya 
+matlab push kiya he matlab github pe upload hogaya  fir ek popup message ayega or signin kerne bolega 
+fir signin with browswer pe click kerneka maltab ye puchta he app he ho na fir username or password likhneka or Authorized git-ecosystem
+ pe click kerneka 
+
+8) fir jo crome pe he github responsitory usko refresh kerneka or project ajaiga 
+
+
+
+
+
+Agar koe image ya font ko heavy he to usko light weight kerneka or fir us image ko upload kerna he to -----------------------------------
+
+
+1) images ko jpeg se webp me convert karege (webp ye light weight hote he)
+eder ek image ko webp me convert kiya he microsoft365.jpg ko webp me convert kiya he or fir usko upload kiya he project me badh me pehele 
+pura project upload kerdiya tha jo microsoft365.jpeg vala image tha usko delete kiya or microsoft365.webp vala convert kerke laya he to 
+microsoft365.webp k Aage U likha rahega matlab Untracked he ab esko project me upload kerna padega to
+
+fir command likhne ka -----------------------------------------------------
+
+
+
+
+
+
+2) fonts ko ttf se wof2 me convert karege (woff2 ye light weight hote he ) 
